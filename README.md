@@ -22,24 +22,6 @@ The application allows users to submit a form with name, email, phone number, an
 • DynamoDB Admin UI for database viewing
 • API unit testing support
 
----
-
-## Technologies Used
-
-• React
-• Vite
-• JavaScript
-• Node.js
-• Express
-• DynamoDB Local
-• AWS SDK
-• Docker
-• Docker Compose
-• Jest
-• Supertest
-
----
-
 ## Project Structure
 
 ```text
